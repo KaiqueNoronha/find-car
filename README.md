@@ -1,4 +1,13 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Find Car - MVP SaaS de Recomendações de Carros
+
+Uma base para MVP com autenticação, onboarding, recomendações e planos premium.
+
+## Arquitetura do MVP
+
+- App Router em `src/app` com áreas de `auth`, `dashboard`, `onboarding`, `recommendations` e `premium`.
+- API Routes em `src/app/api/*` para autenticação, onboarding, recomendação e upload de PDF.
+- Camada de dados leve em `src/lib` (`db.ts`, `auth.ts`, `recommendation.ts`, `types.ts`).
+- Plano grátis limitado a 3 recomendações e plano premium com comparações e mais itens.
 
 ## Getting Started
 
